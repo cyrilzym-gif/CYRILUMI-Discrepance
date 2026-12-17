@@ -22,7 +22,7 @@ Pour 49, le plafond garanti baisse de 43,75 %. L’écart mesuré reste le même
 Soit $K\ge1$ et $0\le x_1\le\cdots\le x_K<1$. Chaque terme a le poids $1/K$. On conserve les répétitions. On note $C$ la moyenne et $D$ la discrépance extrême normalisée sur **tous** les intervalles réels semi-ouverts.
 
 $$
-D=\sup_{0\le u<v\le1}\left|\frac{1}{K}\#\{i:u\le x_i<v\}-(v-u)\right|.
+D=\sup_{0\le u<v\le1}\left|\frac{1}{K}\sum_{i=1}^{K}\mathbf{1}_{[u,v)}(x_i)-(v-u)\right|.
 $$
 
 La formule de rang du lemme de départ donne
