@@ -113,7 +113,9 @@ python -X utf8 verification.py
 
 ## Contributions
 
-**Direction et veille documentaire.** Cyril Szymanski a repéré et sélectionné la Théorie primoriale d’Idriss J. Aberkane. Il a lancé et coordonné l’étude, décidé de rendre les résultats publics et demandé qu’ils soient soumis à l’auteur pour discussion.
+**Direction de CYRILUMI.** Cyril Szymanski contribue à formuler les questions de recherche, propose des pistes et coordonne les travaux. Dans l’[étude sur Riemann](https://doi.org/10.5281/zenodo.24564850), il a proposé de reconstruire le raisonnement à rebours pour vérifier l’enchaînement des étapes.
+
+**Étude de la discrépance.** Cyril Szymanski a sélectionné la Théorie primoriale d’Idriss J. Aberkane, lancé cette étude et demandé que les résultats soient rendus publics et discutés avec l’auteur.
 
 **Travail réalisé avec l’IA.** ChatGPT et Codex (OpenAI) ont effectué la recherche bibliographique complémentaire, formulé la borne et construit la démonstration des 16 cas d’égalité. Ils ont rédigé la note, produit le code et exécuté les contrôles.
 
