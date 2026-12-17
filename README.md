@@ -2,6 +2,8 @@
 
 **Note de travail · 17 décembre 2026 · v1.0**
 
+**Cyril Szymanski — Fondateur et directeur du projet de recherche indépendant CYRILUMI**
+
 Complément indépendant au [chapitre 5, lemme CH05.LEM001, équation (2)](https://github.com/IdrissAberkane/Primorial_Theory/blob/34dee9f18f1e08aaf6a1e169b39404620d048562/Chapters/CH05.md#L69-L93) de la [Théorie primoriale v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1) d’Idriss J. Aberkane.
 
 Pour un entier $n\ge4$, on divise $n$ par chaque nombre premier $p\le\sqrt n$ et on rapporte chaque reste à son diviseur. On obtient une liste de fractions entre 0 inclus et 1 exclu. Jusqu’où leur moyenne peut-elle s’écarter de $1/2$ si l’on connaît la longueur de la liste et sa discrépance, c’est-à-dire son plus grand écart à la répartition uniforme sur un intervalle ?
@@ -109,4 +111,10 @@ python -X utf8 verification.py
 - My Phan, Philip Thomas et Erik Learned-Miller, [*Towards Practical Mean Bounds for Small Samples*](https://proceedings.mlr.press/v139/phan21a/phan21a.pdf#page=8), ICML 2021, section 4.2, équation (51). Le profil $(i/K-\beta)_+$ y apparaît dans la méthode d’Anderson pour les bornes de confiance. La présente question porte sur une liste déterministe et sa discrépance observée.
 - [*Bertrand’s Postulate*](https://math.stanford.edu/~ksound/Math155W10/Bertrand.pdf), notes de Stanford, pour l’existence d’un premier strictement entre $m$ et $2m$ dès $m\ge2$.
 
-**Démarche.** Projet CYRILUMI, à l’initiative de Cyril Szymanski. La dérivation mathématique, la recherche bibliographique, la rédaction et la production du code ont été réalisées avec une assistance substantielle de ChatGPT et Codex (OpenAI). Les contrôles locaux couvrent le périmètre indiqué ci-dessus. Cette note est proposée à la relecture, sans revendication de priorité historique. Les références antérieures ou corrections sont les bienvenues dans les discussions du dépôt via les *Issues*.
+## Contributions
+
+**Direction et veille documentaire.** Cyril Szymanski a repéré et sélectionné la Théorie primoriale d’Idriss J. Aberkane. Il a lancé et coordonné l’étude, décidé de rendre les résultats publics et demandé qu’ils soient soumis à l’auteur pour discussion.
+
+**Travail réalisé avec l’IA.** ChatGPT et Codex (OpenAI) ont effectué la recherche bibliographique complémentaire, formulé la borne et construit la démonstration des 16 cas d’égalité. Ils ont rédigé la note, produit le code et exécuté les contrôles.
+
+Cette note est ouverte à la relecture, sans revendication de priorité scientifique. Les références antérieures ou corrections sont les bienvenues dans les *Issues* du dépôt.
