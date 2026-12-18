@@ -1,5 +1,17 @@
 # CYRILUMI · Discrépance et moyenne des restes
 
+## Après 120 · 18 décembre 2026
+
+[Lire la deuxième note (PDF, 6 pages)](CYRILUMI_Apres_120.pdf) · [Télécharger le dossier de vérification (ZIP)](CYRILUMI_Apres_120_controles.zip)
+
+Pour les restes normalisés étudiés ici, nous proposons une correction de la borne de l’écart de la moyenne à ½. La preuve élémentaire donne une amélioration stricte dès 121. Sur les **999 880 entiers de 121 à 1 000 000**, le rapport entre l’écart observé et la borne initiale atteint son maximum uniquement pour **126**, avec **203/209** (97,13 %). Sur cette même plage, la borne corrigée est atteinte 33 fois, la dernière pour 4 071.
+
+Les contrôles en Lean 4.33.1 portent sur des lemmes intermédiaires. L’argument asymptotique des pages 4 et 5 est proposé à la relecture. La possibilité que le rapport s’approche arbitrairement de 1 reste ouverte. Le dossier contient les preuves, les scripts Python, les sources Lean et les journaux des contrôles.
+
+Les contributions de Cyril Szymanski et des outils d’IA sont détaillées page 6. Cette étude indépendante prolonge la première note sans revendiquer de priorité ni d’approbation par l’auteur de la Théorie primoriale.
+
+## Première note · Borne initiale et 16 cas d’égalité
+
 **Note de travail · 17 décembre 2026 · v1.0**
 
 **Cyril Szymanski — Fondateur et directeur du projet de recherche indépendant CYRILUMI**
